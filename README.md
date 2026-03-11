@@ -1,1 +1,1 @@
-# demo-liqui v1
+# demo-liqui v2
